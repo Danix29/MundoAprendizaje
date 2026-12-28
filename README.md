@@ -6,17 +6,20 @@ Sitio estático, sin frameworks ni compilación de front-end. Se abre con doble 
 
 ---
 
-## ⚠️ Antes de publicar
+<div align="center">
 
-Tres cosas sin resolver. Ninguna impide desarrollar, pero **las tres bloquean la publicación**.
+[![Demo en vivo](https://img.shields.io/badge/Demo_en_vivo-danix29.github.io%2FMundoAprendizaje-2563EB?style=for-the-badge)](https://danix29.github.io/MundoAprendizaje/)
+[![HTML/CSS/JS](https://img.shields.io/badge/Stack-HTML_%C2%B7_CSS_%C2%B7_Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](index.html)
+[![Fichas](https://img.shields.io/badge/Fichas_imprimibles-480-10B981?style=flat-square)](fichas.html)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-| Bloqueo | Dónde | Qué hay que hacer |
-| --- | --- | --- |
-| **Testimonios inventados** | `data/testimonios.js` | Las seis reseñas son ficticias, escritas para poder diseñar la sección. Publicarlas como opiniones reales sería publicidad engañosa. Sustitúyelas por testimonios reales con permiso por escrito, o borra la sección de `index.html`. Mientras `simulados: true`, la web muestra un aviso visible. |
-| **El IVA se suma al precio anunciado** | Ajustes de Payhip | La web anuncia 1,99 € pero el checkout cobra **2,41 €** (1,99 + 0,42 de IVA). En la UE el precio al consumidor debe mostrarse con impuestos incluidos. Hay que cambiar en Payhip que el precio ya incluye impuestos, o subir el precio mostrado en la web. |
-| **Aviso legal sin revisar** | `tienda.html#legal` | «Condiciones de compra» es un borrador de trabajo, no un texto validado. Debe revisarlo un profesional, y hay que añadir los datos fiscales de contacto (nombre o razón social, NIF, domicilio, correo). |
+</div>
 
----
+## Capturas
+
+| Portada | Minijuegos con voz | Catálogo de fichas |
+|:---:|:---:|:---:|
+| ![Inicio de Mundo Aprendizaje](docs/screenshots/inicio.png) | ![Minijuegos de Mundo Aprendizaje](docs/screenshots/juegos.png) | ![Catálogo de fichas imprimibles](docs/screenshots/fichas.png) |
 
 ## 🚀 Puesta en marcha
 
@@ -97,6 +100,8 @@ El generador es **determinista**: la misma ficha produce siempre el mismo conten
 ---
 
 ## 🛠️ Desarrollo
+
+> Las tareas internas pendientes antes de abrir la tienda comercial se registran en [`docs/LAUNCH_CHECKLIST.md`](docs/LAUNCH_CHECKLIST.md).
 
 ### Regenerar y comprobar el contenido
 
@@ -228,3 +233,7 @@ HTML5 semántico, CSS3 con variables nativas y `@media print`, y JavaScript Vani
 En accesibilidad: etiquetas ARIA en los controles icónicos, foco visible, navegación completa por teclado en pestañas, juegos y carruseles, objetivos táctiles de 44 px o más, `prefers-reduced-motion` respetado en CSS y en JS, contraste AA en ambos temas y responsive real sin scroll horizontal.
 
 En rendimiento: el catálogo se recorre con un índice ligero y los ejercicios se cargan solo al abrir un cuaderno, así que navegar las 480 fichas no descarga ni un ejercicio hasta que hace falta.
+
+## Licencia
+
+Distribuido bajo la licencia [MIT](LICENSE).
