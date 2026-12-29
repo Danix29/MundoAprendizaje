@@ -1,25 +1,47 @@
-# 🦉 Mundo Aprendizaje
-
-Plataforma educativa para niñas y niños de **2 a 7 años**: juegos con voz en el navegador, vídeos explicativos y **480 fichas imprimibles** organizadas por tema y curso.
-
-Sitio estático, sin frameworks ni compilación de front-end. Se abre con doble clic en `index.html`.
-
----
-
 <div align="center">
 
-[![Demo en vivo](https://img.shields.io/badge/Demo_en_vivo-danix29.github.io%2FMundoAprendizaje-2563EB?style=for-the-badge)](https://danix29.github.io/MundoAprendizaje/)
-[![HTML/CSS/JS](https://img.shields.io/badge/Stack-HTML_%C2%B7_CSS_%C2%B7_Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](index.html)
-[![Fichas](https://img.shields.io/badge/Fichas_imprimibles-480-10B981?style=flat-square)](fichas.html)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+<img src="docs/social-preview.png" alt="Mundo Aprendizaje — plataforma educativa infantil" width="100%" />
+
+<br /><br />
+
+[![Demo en vivo](https://img.shields.io/badge/Demo_en_vivo-danix29.github.io%2FMundoAprendizaje-EA580C?style=for-the-badge&labelColor=2D241C)](https://danix29.github.io/MundoAprendizaje/)
+[![Fichas](https://img.shields.io/badge/Fichas_imprimibles-480-10B981?style=for-the-badge&labelColor=2D241C)](fichas.html)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge&labelColor=2D241C)](LICENSE)
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Vanilla JS" />
+  <img src="https://img.shields.io/badge/Frameworks-0-10B981?style=flat-square" alt="Zero frameworks" />
+  <img src="https://img.shields.io/badge/Edades-2_a_7_a%C3%B1os-EA580C?style=flat-square" alt="Ages 2-7" />
+</p>
 
 </div>
 
-## Capturas
+---
 
-| Portada | Minijuegos con voz | Catálogo de fichas |
-|:---:|:---:|:---:|
-| ![Inicio de Mundo Aprendizaje](docs/screenshots/inicio.png) | ![Minijuegos de Mundo Aprendizaje](docs/screenshots/juegos.png) | ![Catálogo de fichas imprimibles](docs/screenshots/fichas.png) |
+Plataforma educativa para niñas y niños de **2 a 7 años**: juegos con voz en el navegador, vídeos explicativos y **480 fichas imprimibles** organizadas por tema y curso. Sitio estático, sin frameworks ni compilación de front-end.
+
+## 📸 Capturas
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+  <img src="docs/screenshots/inicio.png" alt="Portada de Mundo Aprendizaje" width="100%" /><br />
+  <sub><b>Portada</b> · acceso directo a rincones, juegos y fichas</sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <img src="docs/screenshots/juegos.png" alt="Minijuegos con voz" width="100%" /><br />
+  <sub><b>Minijuegos con voz</b> · adaptados de 2 a 7 años</sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <img src="docs/screenshots/fichas.png" alt="Catálogo de 480 fichas imprimibles" width="100%" /><br />
+  <sub><b>Fichas imprimibles</b> · muestra gratuita lista para papel</sub>
+</td>
+</tr>
+</table>
+
+---
 
 ## 🚀 Puesta en marcha
 
